@@ -8,6 +8,10 @@ https://youtube.com/playlist?list=PLuHgQVnccGMDUzDDCKW-pCZQY-MMCX5yB
 * &lt; u &gt;
 밑줄 표시
 
+* &lt; table &gt;
+table 태그 안에 
+&lt; tr &gt; , &lt; td &gt; 자식 태그를 넣을 수 있다. &lt; tr &gt; 은 같은 행, &lt; td &gt; 은 열을 구분한다.
+
 ### 2022.02.02
 * &lt; ul &gt;
 정렬되지 않은 리스트를 표현한다.
