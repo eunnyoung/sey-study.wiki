@@ -9,3 +9,8 @@ list-style-type 의 square, circle 등으로 불릿 마크의 모양을 지정�
 * &lt; ol &gt;
 순서가 중요할 때 사용한다.
 list-style-type 으로 카운터 유형을 지정할 수 있다.
+
+* html 에디터 Atom 을 설치했다.
+학교에서 배운대로 웹 에디터로는 Visual Studio Code 만 사용했었기 때문에 새롭게 느껴진다.
+Atom 과 Visual Studio Code 의 장단점은 무엇인가?
+직접 사용해보고, 혹은 주변에 물어보고 비교분석글을 써봐야겠다.
