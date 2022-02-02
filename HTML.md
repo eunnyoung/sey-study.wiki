@@ -2,7 +2,7 @@
 https://youtube.com/playlist?list=PLuHgQVnccGMDUzDDCKW-pCZQY-MMCX5yB
 
 ### 2022.02.02
-* <ul> `<`
+* <ul> &lt;
 정렬되지 않은 리스트를 표현한다.
 list-style-type 의 square, circle 등으로 불릿 마크의 모양을 지정할 수 있다.
 
