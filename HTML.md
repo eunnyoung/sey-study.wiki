@@ -1,6 +1,13 @@
 ## 스터디 자료
 https://youtube.com/playlist?list=PLuHgQVnccGMDUzDDCKW-pCZQY-MMCX5yB
 
+### html 태그
+* &lt; strong &gt;
+굵은 글씨
+
+* &lt; u &gt;
+밑줄 표시
+
 ### 2022.02.02
 * &lt; ul &gt;
 정렬되지 않은 리스트를 표현한다.
