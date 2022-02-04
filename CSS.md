@@ -12,6 +12,6 @@ css 적용할 때 <strong>'#id{스타일 지정}'</strong> 이렇게 사용한�
 중복된 class 명을 사용할 수 있다.<br>
 css 적용할 때 <strong>'.클래스{스타일 지정}'</strong>, 이렇게 사용한다.
 
-* css 연습하기 좋은 사이트
+* css 연습하기 좋은 사이트<br>
 https://flukeout.github.io/ <br>
 https://flexboxfroggy.com/#ko
