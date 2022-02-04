@@ -15,3 +15,5 @@ css 적용할 때 <strong>'.클래스{스타일 지정}'</strong>, 이렇게 사
 * css 연습하기 좋은 사이트<br>
 https://flukeout.github.io/ <br>
 https://flexboxfroggy.com/#ko
+
+* css cheat sheet 프린트하고 틈날 때 보면 좋다. 꿀팁 득템 <br>
