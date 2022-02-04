@@ -1,3 +1,2 @@
 * selector 란 무엇인가?
-
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fmdn.mozillademos.org%2Ffiles%2F16550%2Fselector.png&imgrefurl=https%3A%2F%2Fdeveloper.mozilla.org%2Fko%2Fdocs%2FLearn%2FCSS%2FBuilding_blocks%2FSelectors&tbnid=IcubKb8qp0qjgM&vet=12ahUKEwjxu4bm0Ob1AhVVEKYKHXTyBTgQMygBegUIARDCAQ..i&docid=npdgXHNJlt8aXM&w=471&h=218&q=selector&ved=2ahUKEwjxu4bm0Ob1AhVVEKYKHXTyBTgQMygBegUIARDCAQ)
+![](https://images.app.goo.gl/Bm5eTW9kjjsKdCHq5)
