@@ -12,10 +12,10 @@ id 는 문서 전체에서 유일한 고유식별자 id 를 말한다.<br>
 css 적용할 때 <strong>'.클래스{스타일 지정}'</strong>, 이렇게 사용한다.<br>
 중복된 class 명을 사용할 수 있다.<br>
 
-* css 연습하기 좋은 사이트<br>
+### css 연습하기 좋은 사이트<br>
 https://flukeout.github.io/ <br>
 https://flexboxfroggy.com/#ko
 
-* css cheat sheet 프린트하고 틈날 때 보면 좋다. 꿀팁 득템. <br>
+### css cheat sheet 프린트하고 틈날 때 보면 좋다. 꿀팁 득템. <br>
 
-* em 과 rem 의 차이는 무엇인가?
+### em 과 rem 의 차이는 무엇인가?
